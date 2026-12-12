@@ -8,7 +8,7 @@ CSS = """
 --font:Inter,-apple-system,"Segoe UI",system-ui,sans-serif;color-scheme:dark}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--navy);color:var(--steel);font:17px/1.65 var(--font);-webkit-font-smoothing:antialiased}
+body{overflow-wrap:anywhere;margin:0;background:var(--navy);color:var(--steel);font:17px/1.65 var(--font);-webkit-font-smoothing:antialiased}
 a{color:var(--orange)}
 a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
 .wrap{max-width:1080px;margin:0 auto;padding-inline:20px}
@@ -38,8 +38,8 @@ nav.main .btn{color:var(--navy)}
 section.block{padding:84px 0;border-top:1px solid var(--line)}
 section.block.alt{background:var(--mid)}
 .grid{display:grid;gap:18px;margin-top:34px}
-.g3{grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
-.g2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr))}
+.g2{grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr))}
 .card{background:var(--mid);border:1px solid var(--line);border-radius:16px;padding:26px}
 section.alt .card{background:var(--navy)}
 .card p{margin:10px 0 0;color:var(--steel)}
@@ -54,7 +54,7 @@ section.alt .card{background:var(--navy)}
 .prose h2{font-size:26px;margin-top:44px}
 .prose h3{margin-top:28px}
 .prose ul{padding-left:22px}.prose li{margin:6px 0}
-dl.facts{display:grid;grid-template-columns:max-content 1fr;gap:10px 28px;margin:26px 0}
+dl.facts{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:10px 28px;margin:26px 0}
 dl.facts dt{color:var(--muted);font-weight:600}dl.facts dd{margin:0;color:var(--white)}
 form.beta{display:grid;gap:18px;max-width:560px;margin-top:28px}
 label{display:grid;gap:7px;color:var(--white);font-weight:600;font-size:15px}
